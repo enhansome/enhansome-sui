@@ -45,7 +45,7 @@ Sui is the first Blockchain built for internet scale, enabling fast, scalable, a
 * [Emacs move-mode](https://github.com/amnn/move-mode) ⭐ 19 | 🐛 4 | 🌐 Emacs Lisp | 📅 2025-12-24 - The move-mode package is an Emacs major-mode for editing smart contracts written in the Move programming language.
 * [Move.vim](https://github.com/yanganto/move.vim) ⭐ 5 | 🐛 0 | 🌐 Vim Script | 📅 2025-01-09 - Syntax highlighting that supports the Move 2024 edition.
 * VSCode Move by Mysten Labs - VSCode Extension supports Move on Sui development with LSP features through Move Analyzer developed by Mysten Labs.
-  * [GitHub](https://github.com/MystenLabs/sui/tree/main/external-crates/move/crates/move-analyzer) ⭐ 7,780 | 🐛 858 | 🌐 Rust | 📅 2026-11-30 - [Documentation & Tutorial](https://marketplace.visualstudio.com/items?itemName=mysten.move) - [Further Information](details/ide_vscode_mysten_move_analyzer.md)
+  * [GitHub](https://github.com/MystenLabs/sui/tree/main/external-crates/move/crates/move-analyzer) ⭐ 7,782 | 🐛 859 | 🌐 Rust | 📅 2026-12-02 - [Documentation & Tutorial](https://marketplace.visualstudio.com/items?itemName=mysten.move) - [Further Information](details/ide_vscode_mysten_move_analyzer.md)
 * VSCode Sui Move Analyzer by MoveBit - Alternative VSCode extension developed by MoveBit.
   * [Homepage](https://movebit.xyz/analyzer) - [GitHub](https://github.com/movebit/sui-move-analyzer) ⭐ 41 | 🐛 4 | 🌐 Rust | 📅 2026-02-25 - [Documentation & Tutorial](https://marketplace.visualstudio.com/items?itemName=MoveBit.sui-move-analyzer) - [Further Information](details/ide_vscode_movebit_sui_move_analyzer.md)
 * IntelliJ Sui Move Language Plugin - IntelliJ-based plugin for Move on Sui development.
@@ -53,8 +53,8 @@ Sui is the first Blockchain built for internet scale, enabling fast, scalable, a
 
 ### IDE Utilities
 
-* [Prettier Move Plugin](https://github.com/MystenLabs/sui/tree/main/external-crates/move/crates/move-analyzer/prettier-plugin) ⭐ 7,780 | 🐛 858 | 🌐 Rust | 📅 2026-11-30 - A Move language plugin for the Prettier code formatter.
-* [Tree Sitter Move](https://github.com/MystenLabs/sui/tree/main/external-crates/move/tooling/tree-sitter) ⭐ 7,780 | 🐛 858 | 🌐 Rust | 📅 2026-11-30 - Tree Sitter for Move. [What is tree sitter](https://tree-sitter.github.io/tree-sitter/).
+* [Prettier Move Plugin](https://github.com/MystenLabs/sui/tree/main/external-crates/move/crates/move-analyzer/prettier-plugin) ⭐ 7,782 | 🐛 859 | 🌐 Rust | 📅 2026-12-02 - A Move language plugin for the Prettier code formatter.
+* [Tree Sitter Move](https://github.com/MystenLabs/sui/tree/main/external-crates/move/tooling/tree-sitter) ⭐ 7,782 | 🐛 859 | 🌐 Rust | 📅 2026-12-02 - Tree Sitter for Move. [What is tree sitter](https://tree-sitter.github.io/tree-sitter/).
 * [Sui Extension](https://github.com/zktx-io/sui-extension) ⭐ 9 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-19 - The Sui extension provides seamless support for compiling, deploying, and testing Sui smart contracts directly within VS Code.
   * [Homepage](https://marketplace.visualstudio.com/items?itemName=zktxio.sui-extension) - [Documentation](https://docs.zktx.io/vsce/sui/)
 * ⚠️ Sui Simulator - VSCode Extension to streamline Sui development workflow with intuitive UI.
@@ -67,9 +67,9 @@ Sui is the first Blockchain built for internet scale, enabling fast, scalable, a
 * Sui TypeScript SDK (Mysten Labs) - TypeScript modular library of tools for interacting with the Sui Blockchain.
   * [GitHub](https://github.com/MystenLabs/ts-sdks/tree/main/packages/sui) ⭐ 98 | 🐛 66 | 🌐 TypeScript | 📅 2026-11-26 - [Documentation](https://sdk.mystenlabs.com/typescript) - [Further Information](details/sdk_sui_typescript.md)
 * Sui Kit(Scallop) - Toolkit for interacting with the Sui network in TypeScript.
-  * [GitHub](https://github.com/scallop-io/sui-kit) ⭐ 187 | 🐛 2 | 🌐 TypeScript | 📅 2026-07-28 - [Further Information](details/sdk_sui_kit_scallop.md)
+  * [GitHub](https://github.com/scallop-io/sui-kit) ⭐ 187 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-02 - [Further Information](details/sdk_sui_kit_scallop.md)
 * Sui Rust SDK (Mysten Labs) - Rust SDK to interact with Sui Blockchain.
-  * [GitHub](https://github.com/MystenLabs/sui/tree/main/crates/sui-sdk) ⭐ 7,780 | 🐛 858 | 🌐 Rust | 📅 2026-11-30 - [Documentation](https://mystenlabs.github.io/sui/sui_sdk/index.html) - [Further Information](details/sdk_sui_rust.md)
+  * [GitHub](https://github.com/MystenLabs/sui/tree/main/crates/sui-sdk) ⭐ 7,782 | 🐛 859 | 🌐 Rust | 📅 2026-12-02 - [Documentation](https://mystenlabs.github.io/sui/sui_sdk/index.html) - [Further Information](details/sdk_sui_rust.md)
 * Pysui - Python SDK to interact with Sui Blockchain.
   * [GitHub](https://github.com/FrankC01/pysui?tab=readme-ov-file) ⭐ 211 | 🐛 5 | 🌐 Python | 📅 2026-09-15 - [Documentation](https://pysui.readthedocs.io/en/latest/index.html) - [Pypi](https://pypi.org/project/pysui/) - [Discord](https://discord.gg/uCGYfY4Ph4) - [Further Information](details/sdk_pysui.md)
 * Sui Go SDK (SuiVision) - Golang SDK to interact with Sui Blockchain.
@@ -90,7 +90,7 @@ Sui is the first Blockchain built for internet scale, enabling fast, scalable, a
 ### DeFi SDKs
 
 * [Cetus CLMM SDK](https://github.com/CetusProtocol/cetus-clmm-sui-sdk) ⭐ 69 | 🐛 8 | 🌐 TypeScript | 📅 2025-02-28 - The official Cetus SDK specifically designed for seamless integration with Cetus-CLMM on Sui.
-* [Scallop SDK](https://github.com/scallop-io/sui-scallop-sdk) ⭐ 56 | 🐛 1 | 🌐 TypeScript | 📅 2026-10-18 - The TypeScript SDK for interacting with the Scallop lending protocol on the Sui network.
+* [Scallop SDK](https://github.com/scallop-io/sui-scallop-sdk) ⭐ 56 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-02 - The TypeScript SDK for interacting with the Scallop lending protocol on the Sui network.
 * [NAVI Protocol SDK](https://github.com/naviprotocol/navi-sdk) ⭐ 47 | 🐛 7 | 🌐 TypeScript | 📅 2026-03-04 - The NAVI TypeScript SDK Client provides tools for interacting with the Sui Blockchain networks, designed for handling transactions, accounts, and smart contracts efficiently.
 * [Aftermath SDK](https://github.com/AftermathFinance/aftermath-ts-sdk) ⭐ 29 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-21 - The TypeScript SDK for interacting with Aftermath Protocol.
 * [7k Aggregator SDK](https://github.com/7k-ag/7k-sdk-ts) ⚠️ Archived - The TypeScript SDK for interacting with 7k Aggregator protocol.
@@ -104,11 +104,11 @@ Sui is the first Blockchain built for internet scale, enabling fast, scalable, a
 * Sui Wallet Standard (Mysten Labs) - A suite of standard utilities for implementing wallets and libraries based on the [Wallet Standard](https://github.com/wallet-standard/wallet-standard/) ⭐ 369 | 🐛 25 | 🌐 TypeScript | 📅 2026-06-03.
   * [GitHub](https://github.com/MystenLabs/ts-sdks/tree/main/packages/wallet-standard) ⭐ 98 | 🐛 66 | 🌐 TypeScript | 📅 2026-11-26 - [Documentation](https://docs.sui.io/standards/wallet-standard)
 * [Sui Client Gen (Kuna Labs)](https://github.com/kunalabs-io/sui-client-gen/tree/master) ⭐ 102 | 🐛 3 | 🌐 TypeScript | 📅 2026-08-26 - A tool for generating TS SDKs for Sui Move smart contracts. Supports code generation both for source code and on-chain packages with no IDLs or ABIs required.
-* [TypeMove (Sentio)](https://github.com/sentioxyz/typemove/blob/main/packages/sui/Readme.md) ⭐ 51 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-24 - Generate TypeScript bindings for Sui contracts.
+* [TypeMove (Sentio)](https://github.com/sentioxyz/typemove/blob/main/packages/sui/Readme.md) ⭐ 51 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-01 - Generate TypeScript bindings for Sui contracts.
 * [BCS Rust](https://github.com/zefchain/bcs) ⭐ 35 | 🐛 4 | 🌐 Rust | 📅 2026-11-20 - BCS with Rust.
 * [BCS Swift](https://github.com/OpenDive/SuiKit/tree/main/Sources/SuiKit/Utils/BCS) ⭐ 22 | 🐛 19 | 🌐 Swift | 📅 2025-12-11 - BCS with Swift.
 * [BCS Unity](https://github.com/OpenDive/Sui-Unity-SDK/tree/main/Assets/Sui-Unity-SDK/Code/OpenDive.BCS) ⭐ 22 | 🐛 14 | 🌐 C# | 📅 2025-11-12 - BCS with Unity C#.
-* [Sui APIs (Mysten Labs)](https://github.com/MystenLabs/sui-apis) ⭐ 19 | 🐛 2 | 🌐 Makefile | 📅 2026-11-30 - Public Sui gRPC interface definitions for generating client libraries, documentation, and other artifacts.
+* [Sui APIs (Mysten Labs)](https://github.com/MystenLabs/sui-apis) ⭐ 19 | 🐛 3 | 🌐 Makefile | 📅 2026-12-01 - Public Sui gRPC interface definitions for generating client libraries, documentation, and other artifacts.
 * [CoinMeta (Polymedia)](https://github.com/juzybits/polymedia-coinmeta) ⭐ 7 | 🐛 4 | 🌐 TypeScript | 📅 2025-02-23 - Library for fetching coin metadata for Sui coins.
 * [BCS Dart](https://github.com/mofalabs/bcs) ⭐ 2 | 🐛 0 | 🌐 Dart | 📅 2026-07-13 - BCS with Dart.
 * [Dubhe Client BCS Decoding (Dubhe Engine)](https://github.com/0xobelisk/dubhe-docs/blob/main/pages/dubhe/sui/client.mdx#bcs-data-decoding) ⭐ 0 | 🐛 4 | 🌐 MDX | 📅 2025-08-11 - Library for supports automatic parsing of BCS types based on contract metadata information and automatic conversion formatting.
@@ -167,8 +167,8 @@ Sui is the first Blockchain built for internet scale, enabling fast, scalable, a
 
 ### Smart Contract Toolkits
 
-* [Move on Sui examples (Mysten Labs)](https://github.com/MystenLabs/sui/tree/main/examples/move) ⭐ 7,780 | 🐛 858 | 🌐 Rust | 📅 2026-11-30 - Examples of Move on Sui applications.
-* [suiup (Mysten Labs)](https://github.com/MystenLabs/suiup) ⭐ 81 | 🐛 5 | 🌐 Rust | 📅 2026-11-02 - Installer and version manager for command-line tools in the Sui ecosystem.
+* [Move on Sui examples (Mysten Labs)](https://github.com/MystenLabs/sui/tree/main/examples/move) ⭐ 7,782 | 🐛 859 | 🌐 Rust | 📅 2026-12-02 - Examples of Move on Sui applications.
+* [suiup (Mysten Labs)](https://github.com/MystenLabs/suiup) ⭐ 81 | 🐛 6 | 🌐 Rust | 📅 2026-12-01 - Installer and version manager for command-line tools in the Sui ecosystem.
 * [Dubhe CLI (Dubhe Engine)](https://github.com/0xobelisk/dubhe/tree/main/packages/sui-cli) ⭐ 74 | 🐛 10 | 🌐 TypeScript | 📅 2026-11-08 - For building, and managing Dapps built on Dubhe Engine in Sui.
   * [Documentation](https://dubhe-docs.obelisk.build/dubhe/sui/cli)
 * [Cetus CLMM](https://github.com/CetusProtocol/cetus-contracts/tree/main/packages/cetus_clmm) ⭐ 31 | 🐛 1 | 🌐 Move | 📅 2026-11-28 - The Cetus CLMM DEX open-source code.
@@ -244,8 +244,8 @@ Sui is the first Blockchain built for internet scale, enabling fast, scalable, a
 
 ## AI
 
-* [Eliza](https://github.com/elizaOS/eliza) ⭐ 19,936 | 🐛 15 | 🌐 Java | 📅 2026-11-30 - Autonomous agents for everyone.
-* [Mysten Labs Agent Skills](https://github.com/MystenLabs/skills) ⭐ 25 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-30 - Reusable agent skills for building on Sui with Claude Code, Cursor, Codex, and other AI coding agents.
+* [Eliza](https://github.com/elizaOS/eliza) ⭐ 19,946 | 🐛 9 | 🌐 Java | 📅 2026-12-02 - Autonomous agents for everyone.
+* [Mysten Labs Agent Skills](https://github.com/MystenLabs/skills) ⭐ 25 | 🐛 25 | 🌐 JavaScript | 📅 2026-12-02 - Reusable agent skills for building on Sui with Claude Code, Cursor, Codex, and other AI coding agents.
 * [Talus](https://docs.talus.network/) - Build autonomous digital economy powered by Sui.
   * [GitHub](https://github.com/Talus-Network) - [Quick Start](https://docs.talus.network/getting-started/math-branching-quickstart)
 * [Atoma](https://atoma.network/) - Developer-focused infrastructure for private, verifiable, and fully customized AI experiences.
@@ -268,4 +268,4 @@ Sui is the first Blockchain built for internet scale, enabling fast, scalable, a
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
